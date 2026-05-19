@@ -1,0 +1,83 @@
+name: circlehub
+description: "CircleHub - Lost & Found platform for JnU campus community."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Icons
+  cupertino_icons: ^1.0.8
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+  hooks_riverpod: ^2.6.1
+  flutter_hooks: ^0.20.5
+
+  # Networking
+  dio: ^5.7.0
+  retrofit: ^4.4.1
+  json_annotation: ^4.9.0
+
+  # Navigation
+  go_router: ^14.6.3
+
+  # Secure Storage  (tokens, sensitive data)
+  flutter_secure_storage: ^9.2.4
+
+  # Local Cache
+  shared_preferences: ^2.3.3
+  path_provider: ^2.1.5
+
+  # Environment
+  flutter_dotenv: ^5.2.1
+
+  # UI / UX
+  google_fonts: ^6.2.1
+  flutter_animate: ^4.5.0
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
+
+  # Image Handling
+  image_picker: ^1.1.2
+  flutter_image_compress: ^2.4.0
+
+  # Functional Programming
+  dartz: ^0.10.1
+
+  # Utilities
+  equatable: ^2.0.7
+  intl: ^0.19.0
+  fl_chart: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+  # Code Generation
+  build_runner: ^2.4.14
+  riverpod_generator: ^2.6.1
+  retrofit_generator: ^9.1.6
+  json_serializable: ^6.8.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - .env
+    - assets/logo/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo/logo.png"
+  min_sdk_android: 21
+  remove_alpha_ios: true
